@@ -64,7 +64,7 @@ C'est comme une sonnette : des qu'on appuie dessus (push), le robot se met en ma
 
 Il fait son travail sur **2 ordinateurs differents** en meme temps :
 - Un ordinateur avec **Ubuntu latest** (la derniere version)
-- Un ordinateur avec **Ubuntu 20.04** (une version plus ancienne)
+- Un ordinateur avec **Ubuntu 22.04** (une version plus ancienne)
 
 C'est ce qu'on appelle une **matrix** (matrice). C'est comme faire un test dans 2 salles de classe differentes pour verifier que ca marche partout.
 
